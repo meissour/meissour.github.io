@@ -14,7 +14,7 @@
 | **PhotoTrace** | عطيه صورة الكليان، وهو يلقى الملف الأصلي فالحاسوب ديالك. | قريبا |
 | **السلكة** | مصحف وتسميع بروايتي ورش وحفص، بلا أنترنيت. وقف لله، فابور. | [الصفحة](https://meissour.github.io/assalka/) · [تحميل](https://github.com/meissour/assalka/releases/latest/download/assalka.apk) · [الشرح](https://youtu.be/8XqW7SpIOgY) · [يوتيوب](https://www.youtube.com/@assalka-r1r) · [فيسبوك](https://www.facebook.com/profile.php?id=61598070297573) |
 | **KDP Puzzle Studio Pro** | كيصنع كتب الألغاز والتلوين والدفاتر لأمازون KDP، مع الغلاف. | [الصفحة](https://github.com/meissour/kdp-puzzle-studio-download) · [تحميل](https://github.com/meissour/kdp-puzzle-studio-download/releases/latest/download/KDP-Puzzle-Studio-Pro-Setup.exe) · [الشرح](https://youtu.be/JiaI5TlqT4Q) · [يوتيوب](https://www.youtube.com/@KDP.Puzzle.Studio) · [فيسبوك](https://www.facebook.com/profile.php?id=61598280891324) |
-| **إدارة عملاء الحجامة** | الزبناء والجلسات والمواعيد لمراكز الحجامة، مع تذكير واتساب. | [الصفحة](https://github.com/meissour/hijama-clients-manager-download) · [تحميل](https://github.com/meissour/hijama-clients-manager-download/releases/latest/download/Hijama-Clients-Manager-Setup.exe) |
+| **إدارة عملاء الحجامة** | الزبناء والجلسات والمواعيد لمراكز الحجامة، مع تذكير واتساب. | [الصفحة](https://github.com/meissour/hijama-clients-manager-download) · [تحميل](https://github.com/meissour/hijama-clients-manager-download/releases/latest/download/Hijama-Clients-Manager-Setup.exe) · [يوتيوب](https://www.youtube.com/@HijamaClientsManager) · [فيسبوك](https://www.facebook.com/profile.php?id=61597810393437) |
 
 للتفعيل والأسئلة، واتساب: [0702419492](https://wa.me/212702419492)
 

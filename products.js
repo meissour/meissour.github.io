@@ -41,6 +41,7 @@ const GROUPS = [
       video: "https://youtu.be/JiaI5TlqT4Q", youtube: YT + "KDP.Puzzle.Studio", facebook: FB + "61598280891324" },
     { id: "hijama", name: "إدارة عملاء الحجامة", text: "الزبناء والجلسات والمواعيد لمراكز الحجامة، مع تذكير واتساب.", on: "ويندوز 10 و11، أندرويد",
       page: GH + "hijama-clients-manager-download",
-      download: GH + "hijama-clients-manager-download/releases/latest/download/Hijama-Clients-Manager-Setup.exe" },
+      download: GH + "hijama-clients-manager-download/releases/latest/download/Hijama-Clients-Manager-Setup.exe",
+      youtube: YT + "HijamaClientsManager", facebook: FB + "61597810393437" },
   ]},
 ];
