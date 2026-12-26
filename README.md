@@ -16,6 +16,8 @@
 | **KDP Puzzle Studio Pro** | كيصنع كتب الألغاز والتلوين والدفاتر لأمازون KDP، مع الغلاف. | [الصفحة](https://github.com/meissour/kdp-puzzle-studio-download) · [تحميل](https://github.com/meissour/kdp-puzzle-studio-download/releases/latest/download/KDP-Puzzle-Studio-Pro-Setup.exe) · [الشرح](https://youtu.be/JiaI5TlqT4Q) · [يوتيوب](https://www.youtube.com/@KDP.Puzzle.Studio) · [فيسبوك](https://www.facebook.com/profile.php?id=61598280891324) |
 | **إدارة عملاء الحجامة** | الزبناء والجلسات والمواعيد لمراكز الحجامة، مع تذكير واتساب. | [الصفحة](https://github.com/meissour/hijama-clients-manager-download) · [تحميل](https://github.com/meissour/hijama-clients-manager-download/releases/latest/download/Hijama-Clients-Manager-Setup.exe) · [يوتيوب](https://www.youtube.com/@HijamaClientsManager) · [فيسبوك](https://www.facebook.com/profile.php?id=61597810393437) |
 
+تبع Soft Maroc: [يوتيوب](https://www.youtube.com/@SoftMaroc.Officiel) · [فيسبوك](https://www.facebook.com/profile.php?id=61597996505401)
+
 للتفعيل والأسئلة، واتساب: [0702419492](https://wa.me/212702419492)
 
 </div>
