@@ -28,7 +28,10 @@ const GROUPS = [
       page: GH + "filtre-impression",
       download: GH + "filtre-impression/releases/latest/download/Filtre-Impression-Setup.exe",
       video: "https://youtu.be/791ws_of7M4", youtube: YT + "Filtre.Impression", facebook: FB + "61598089019750" },
-    { id: "phototrace", name: "PhotoTrace", text: "عطيه صورة الكليان، وهو يلقى الملف الأصلي فالحاسوب ديالك.", on: "ويندوز 10 و11", soon: true },
+    { id: "phototrace", name: "PhotoTrace", text: "عطيه صورة الكليان، وهو يلقى الملف الأصلي فالحاسوب ديالك.", on: "ويندوز 10 و11",
+      page: "https://meissour.github.io/phototrace/",
+      download: GH + "phototrace/releases/latest/download/PhotoTrace-Setup.exe",
+      youtube: YT + "PhotoTraceApp" },
   ]},
   { title: "برامج وتطبيقات أخرى", items: [
     { id: "assalka", name: "السلكة", text: "مصحف وتسميع بروايتي ورش وحفص، بلا أنترنيت. وقف لله، فابور.", on: "أندرويد 8 أو أحدث",
