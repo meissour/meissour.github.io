@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar-MA" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soft Maroc | سوفت ماروك</title>
+<meta name="description" content="جميع البرامج والتطبيقات ديالنا فبلاصة وحدة: التحميل، الشرح، يوتيوب وفيسبوك.">
+<meta property="og:title" content="Soft Maroc | سوفت ماروك">
+<meta property="og:description" content="جميع البرامج والتطبيقات ديالنا فبلاصة وحدة.">
+<meta property="og:image" content="https://meissour.github.io/img/og.jpg">
+<meta property="og:url" content="https://meissour.github.io/">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:Cairo;font-weight:400;src:url(fonts/cairo-arabic-400-normal.woff2);unicode-range:U+0600-06FF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:700;src:url(fonts/cairo-arabic-700-normal.woff2);unicode-range:U+0600-06FF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:800;src:url(fonts/cairo-arabic-800-normal.woff2);unicode-range:U+0600-06FF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:400;src:url(fonts/cairo-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Cairo;font-weight:700;src:url(fonts/cairo-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Cairo;font-weight:800;src:url(fonts/cairo-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+:root{color-scheme:light dark;--bg:#eef2f5;--card:#fff;--ink:#14212b;--soft:#52626e;--line:#d5dde3;--brand:#b3264a;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#10181e;--card:#19242c;--ink:#edf2f5;--soft:#a3b2bd;--line:#2d3b45;--brand:#f0809a;--on:#1d0a10}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 Cairo,Tahoma,sans-serif}
+.wrap{width:min(1080px,100% - 32px);margin-inline:auto}
+header{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;padding-block:56px 40px}
+h1{font-size:clamp(2.3rem,6vw,3.6rem);font-weight:800;line-height:1.25;margin:0 0 8px}
+header p{margin:0 0 20px;font-size:1.13rem;color:var(--soft);max-width:34ch}
+.icons{display:grid;grid-template-columns:repeat(3,84px);gap:14px}
+.icons a{border-radius:20px}
+.icons img{display:block;width:100%;height:auto;border-radius:20px;transition:transform .15s}
+.icons a:hover img{transform:translateY(-3px)}
+h2{font-size:1.4rem;font-weight:800;margin:32px 0 12px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:18px}
+article{display:grid;grid-template-columns:72px 1fr auto;gap:18px;align-items:center;padding:20px;scroll-margin-top:16px}
+article+article{border-top:1px solid var(--line)}
+article:target{box-shadow:inset 0 0 0 2px var(--brand);border-radius:18px}
+article>img{width:72px;height:72px;border-radius:17px}
+h3{font-size:1.15rem;font-weight:700;margin:0;line-height:1.5}
+h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline}
+article p{margin:0;color:var(--soft)}
+.on{font-size:.88rem}
+.links{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:2px}
+.links a,footer a{color:var(--brand);font-weight:700;padding-block:7px;text-underline-offset:4px}
+.btn{display:inline-block;background:var(--brand);color:var(--on);font-weight:700;text-decoration:none;padding:9px 22px;border-radius:12px;white-space:nowrap;text-align:center}
+.btn.alt{background:none;color:var(--brand);box-shadow:inset 0 0 0 2px var(--brand)}
+.btn:hover{filter:brightness(1.1)}
+a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+footer{padding-block:36px 48px;color:var(--soft)}
+footer p{margin:0}
+@media(max-width:720px){
+ header{grid-template-columns:1fr;gap:28px;padding-block:32px 8px}
+ .icons{grid-template-columns:repeat(5,1fr);gap:10px}.icons img,.icons a{border-radius:14px}
+ article{grid-template-columns:56px 1fr;gap:12px 14px;align-items:start;padding:18px 16px}
+ article>img{width:56px;height:56px;border-radius:14px}
+ article .btn{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.icons img{transition:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div>
+    <h1>Soft Maroc</h1>
+    <p>جميع البرامج والتطبيقات ديالنا فبلاصة وحدة. ختار البرنامج، حملو، وشوف الشرح ديالو.</p>
+    <a class="btn" id="wa">سولنا فواتساب</a>
+  </div>
+  <nav class="icons" id="icons" aria-label="البرامج"></nav>
+</header>
+<main class="wrap" id="main"><noscript><a href="https://github.com/meissour">جميع البرامج على GitHub</a></noscript></main>
+<footer class="wrap">
+  <p>للتفعيل والأسئلة: واتساب <a id="wa2"><bdi>0702419492</bdi></a></p>
+  <p><a href="https://github.com/meissour?tab=repositories">جميع المشاريع على GitHub</a></p>
+</footer>
+<script src="products.js"></script>
+<script>
+const wa = t => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+document.getElementById("wa").href = document.getElementById("wa2").href = wa("السلام، بغيت نسول على البرامج ديالكم");
+const LABELS = { page: "صفحة البرنامج", video: "فيديو الشرح", youtube: "يوتيوب", facebook: "فيسبوك" };
+const row = p => `<article id="${p.id}">
+  <img src="img/${p.id}.webp" alt="" width="72" height="72">
+  <div><h3>${p.page ? `<a href="${p.page}">${p.name}</a>` : p.name}</h3><p>${p.text}</p><p class="on">${p.on}</p>
+  <div class="links">${Object.keys(LABELS).filter(k => p[k]).map(k => `<a href="${p[k]}" aria-label="${LABELS[k]}: ${p.name}">${LABELS[k]}</a>`).join("")}</div></div>
+  ${p.soon ? `<a class="btn alt" href="${wa("السلام، بغيت نسول على " + p.name)}">قريبا، سول عليه</a>` : `<a class="btn" href="${p.download}" aria-label="تحميل ${p.name}">تحميل</a>`}
+</article>`;
+document.getElementById("main").innerHTML = GROUPS.map(g => `<section><h2>${g.title}</h2><div class="list">${g.items.map(row).join("")}</div></section>`).join("");
+document.getElementById("icons").innerHTML = GROUPS.flatMap(g => g.items).map(p => `<a href="#${p.id}" title="${p.name}"><img src="img/${p.id}.webp" alt="${p.name}" width="84" height="84"></a>`).join("");
+</script>
+</body>
+</html>
